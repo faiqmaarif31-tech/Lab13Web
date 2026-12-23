@@ -170,29 +170,30 @@ Screenshot yang disiapkan untuk dokumentasi Praktikum 13:
 
 3. Pencarian AJAX – Jaringan.![alt text](<screenshot praktikum 13/3.png>)
 
-4. Pagination.![alt text](<screenshot praktikum 13/4.png>)
+4. Pagination.
+    ![alt text](<screenshot praktikum 13/4.png>)
 
-5. Pencarian Tanpa Hasil – zzzzxyz123.![alt text](<screenshot praktikum 13/5.png>)
+6. Pencarian Tanpa Hasil – zzzzxyz123.![alt text](<screenshot praktikum 13/5.png>)
 
-6. Pengujian Endpoint API.![alt text](<screenshot praktikum 13/6.png>)
+7. Pengujian Endpoint API.![alt text](<screenshot praktikum 13/6.png>)
 
-7. Pengujian Network Fetch/XHR.![alt text](<screenshot praktikum 13/7.png>)
+8. Pengujian Network Fetch/XHR.![alt text](<screenshot praktikum 13/7.png>)
 
-8. Login Berhasil.![alt text](<screenshot praktikum 13/8.png>)
+9. Login Berhasil.![alt text](<screenshot praktikum 13/8.png>)
 
-9. Akses Tanpa Login.![alt text](<screenshot praktikum 13/9.png>)
+10. Akses Tanpa Login.![alt text](<screenshot praktikum 13/9.png>)
 
-10. Tambah Artikel.![alt text](<screenshot praktikum 13/10.png>)
+11. Tambah Artikel.![alt text](<screenshot praktikum 13/10.png>)
 
-11. Ubah Artikel.![alt text](<screenshot praktikum 13/11.png>)
+12. Ubah Artikel.![alt text](<screenshot praktikum 13/11.png>)
 
-12. Hapus Artikel.![alt text](<screenshot praktikum 13/12.png>)
+13. Hapus Artikel.![alt text](<screenshot praktikum 13/12.png>)
 
-13. Performa Daftar Artikel.![alt text](<screenshot praktikum 13/13.png>)
+14. Performa Daftar Artikel.![alt text](<screenshot praktikum 13/13.png>)
 
-14. Performa Dashboard.![alt text](<screenshot praktikum 13/14.png>)
+15. Performa Dashboard.![alt text](<screenshot praktikum 13/14.png>)
 
-15. Usability Testing.
+16. Usability Testing.
 1. Login
 ![alt text](<screenshot praktikum 13/15.1.jpeg>)
 2. Buka Daftar Artikel
